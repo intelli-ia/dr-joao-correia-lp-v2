@@ -131,8 +131,8 @@ export default function HeroSection() {
               className="text-2xl sm:text-4xl lg:text-[2.6rem] font-bold leading-tight"
               style={{ fontFamily: "Cairo, sans-serif", color: "#152942" }}
             >
-              Trato com seriedade o que você{" "}
-              <span style={{ color: "#E49804" }}>esconde por vergonha.</span>
+              Coloproctologista em Ilhéus e Itabuna:{" "}
+              <span style={{ color: "#E49804" }}>Procedimentos minimamente invasivos.</span>
             </h1>
 
             {/* H2 */}
@@ -140,8 +140,7 @@ export default function HeroSection() {
               className="text-base sm:text-xl font-medium leading-relaxed max-w-xl"
               style={{ color: "#152942", opacity: 0.75, fontFamily: "Cairo, sans-serif" }}
             >
-              Cirurgião geral e coloproctologista em Ilhéus e Itabuna. Procedimentos
-              minimamente invasivos para quem quer{" "}
+              Trato com seriedade o que você esconde por vergonha. Para quem quer{" "}
               <span className="font-semibold" style={{ color: "#152942", opacity: 1 }}>
                 resolver, não adiar.
               </span>

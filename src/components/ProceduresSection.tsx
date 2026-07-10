@@ -77,7 +77,7 @@ const procedures = [
       </svg>
     ),
     title: "Colonoscopia",
-    desc: "Exame completo do intestino grosso com sedação. Indicado para rastreamento de câncer colorretal, sangramento e doenças inflamatórias intestinais.",
+    desc: "Indicado para quem sofre de sangramentos, doenças intestinais e rastreio de cancro colorretal. Exame completo do intestino grosso, realizado com sedação.",
   },
   {
     icon: (
@@ -87,7 +87,7 @@ const procedures = [
       </svg>
     ),
     title: "Endoscopia digestiva alta",
-    desc: "Avalia esôfago, estômago e duodeno. Identifica úlceras, gastrites e alterações que causam sintomas persistentes sem causa aparente.",
+    desc: "Identifica a causa de dores e sintomas persistentes, investigando a presença de úlceras ou gastrites. Uma avaliação minuciosa da parte superior do aparelho digestivo.",
   },
   {
     icon: (
@@ -128,7 +128,7 @@ const procedures = [
       </svg>
     ),
     title: "Tratamento com laser",
-    desc: "Tecnologia de precisão para hemorroidas e fístulas — menos dor, menos sangramento e cicatrização mais rápida.",
+    desc: "A tecnologia de maior precisão contra a hemorróida, capaz de reduzir drasticamente o desconforto e acelerar a sua cicatrização. Esse método inovador também é aplicado no tratamento de fístulas.",
   },
   {
     icon: (
@@ -138,7 +138,7 @@ const procedures = [
       </svg>
     ),
     title: "Hemorroidas, fissuras e fístulas",
-    desc: "Para casos que não respondem ao tratamento clínico. Procedimento indicado com critério e pós-operatório acompanhado de perto.",
+    desc: "A solução definitiva para a hemorróida quando o tratamento clínico convencional deixa de trazer alívio. O procedimento é indicado com rigor médico, garantindo um acompanhamento de perto durante toda a sua recuperação.",
   },
 ];
 

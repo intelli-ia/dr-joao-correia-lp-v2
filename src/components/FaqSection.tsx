@@ -24,7 +24,7 @@ const faqs = [
     a: "Vesícula, hérnias e a maioria das cirurgias intestinais — com recuperação mais rápida e menos dor do que na cirurgia aberta convencional.",
   },
   {
-    q: "Sangramento ou fissura sempre resulta em cirurgia?",
+    q: "Hemorróida sempre resulta em cirurgia?",
     a: "Não. A maioria dos casos se resolve com tratamento clínico. A cirurgia é indicada só quando realmente necessário, e isso é avaliado com cuidado na consulta.",
   },
 ];
